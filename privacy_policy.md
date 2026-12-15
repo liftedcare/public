@@ -192,7 +192,7 @@ This section explains how we use information you give us when you tell us about 
 
 **What we collect.** Your name, your work email address, your organisation's name and postcode, the roles you want to fill, and anything else you tell us in the chat. If we don't yet cover your area, you can join our waiting list with the same details.
 
-**Why we use it.** To reply to you, discuss your staffing needs, and tell you when we cover your area if you join the waiting list. We do this because it's in our legitimate interests to respond to organisations that contact us, and you would expect us to. [Or: to take steps you've asked for before we enter into a contract with you.]
+**Why we use it.** To reply to you, discuss your staffing needs, and tell you when we cover your area if you join the waiting list. We do this because it's in our legitimate interests to respond to organisations that contact us, and you would expect us to.
 
 **Keeping the site secure.** To stop automated abuse, we use Cloudflare Turnstile to check that the form is being used by a person. Cloudflare processes technical information from your device to do this. We also keep a scrambled form of your IP address for up to two hours to limit repeated submissions. We can't use it to find out who you are, and it's deleted automatically.
 
@@ -200,7 +200,7 @@ This section explains how we use information you give us when you tell us about 
 
 - Your details are stored with Amazon Web Services in London.
 - A copy is sent to a private channel in Slack, which our team uses to respond quickly.
-- Slack and Cloudflare are based in the United States. Where your information is transferred outside the UK, we rely on [the UK International Data Transfer Addendum / the UK Extension to the EU–US Data Privacy Framework / other safeguard] to protect it.
+- Slack and Cloudflare are based in the United States. Where your information is transferred outside the UK, we rely on the UK Extension to the EU–US Data Privacy Framework or the UK International Data Transfer Addendum, depending on the provider, to protect it.
 
 **How long we keep it.** We keep your enquiry for 180 days, then delete it automatically. The copy in our Slack channel is also deleted automatically after 180 days. If we go on to work with your organisation, we keep the information we need for that relationship as described in section 12. Backup copies are deleted within a further 35 days.
 
