@@ -144,7 +144,7 @@ All information you provide to us is stored on our secure servers. Where we have
 
 Unfortunately, the transmission of information via the internet is not completely secure. Although we will do our best to protect your personal data, we cannot guarantee the security of your data transmitted to our site; any transmission is at your own risk. Once we have received your information, we will use strict procedures and security features to try to prevent unauthorised access.
 
-All the personal data is processed in the UK however for IT hosting and maintenance your information may be situated outside the European Economic Area (EEA).
+We mainly process personal data in the UK. Some of our IT hosting and service providers may hold or access your information outside the UK. When this happens, we make sure it is protected by safeguards required by UK data protection law, such as a UK adequacy decision or the UK International Data Transfer Agreement or Addendum.
 
 You might find links to third party websites on our website. These websites should have their own privacy policies, which you should check. We do not accept any responsibility or liability for their policies whatsoever as we have no control over them.
 
@@ -167,16 +167,18 @@ If you are not satisfied with the way in which we deal with your request, you ca
 
 ## 11. COOKIES
 
-Our website uses cookies to distinguish you from other users of our website. This helps us to provide you with a good experience when you browse our website and allows us to improve our site. By continuing to browse the site, you are agreeing to our use of cookies.
+Some of our websites use cookies and some do not. Where a site uses cookies, it will tell you which ones when you first visit.
 
-A cookie is a small file of letters and numbers that we store on your browser or the hard drive of your computer if you agree. Cookies contain information that is transferred to your computer’s hard drive.
+A cookie is a small file of letters and numbers that a website stores on your browser or device. Cookies help us give you a good experience when you browse a website and help us improve it.
 
-We use the following cookies:
+The cookies our websites may use fall into these types:
 
-- Strictly necessary cookies. These are cookies that are required for the operation of our website. They include, for example, cookies that enable you to log into secure areas of our website, use a shopping cart or make use of e-billing services.
-- Analytical/performance cookies. These allow us to recognise and count the number of visitors and to see how visitors move around our website when they are using it. This helps us to improve the way our website works, for example, by ensuring that users are finding what they are looking for easily.
-- Functionality cookies. These are used to recognise you when you return to our website. This enables us to personalise our content for you, greet you by name and remember your preferences (for example, your choice of language or region).
-- Targeting cookies. These cookies record your visit to our website, the pages you have visited and the links you have followed. We will use this information to make our website and the advertising displayed on it more relevant to your interests. We may also share this information with third parties for this purpose.
+- Strictly necessary cookies. These are needed for a website to work. They include, for example, cookies that let you log into secure areas of a website, use a shopping cart or use e-billing services.
+- Analytical/performance cookies. These let us recognise and count the number of visitors and see how visitors move around a website. This helps us improve the way it works, for example by making sure people find what they are looking for easily.
+- Functionality cookies. These recognise you when you return to a website. This lets us personalise content for you, greet you by name and remember your preferences (for example, your choice of language or region).
+- Targeting cookies. These record your visit to a website, the pages you have visited and the links you have followed. We use this information to make the website and the advertising shown on it more relevant to your interests. We may also share this information with third parties for this purpose.
+
+We only set cookies that are not strictly necessary if you agree to them. You can change your choice at any time, and you can also block or delete cookies in your browser settings. If you block strictly necessary cookies, parts of a website may not work.
 
 ## 12. RETENTION OF INFORMATION
 
