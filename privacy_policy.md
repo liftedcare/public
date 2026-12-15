@@ -180,6 +180,8 @@ The cookies our websites may use fall into these types:
 
 We only set cookies that are not strictly necessary if you agree to them. You can change your choice at any time, and you can also block or delete cookies in your browser settings. If you block strictly necessary cookies, parts of a website may not work.
 
+For what hire.lifted-talent.com stores on or reads from your device, see section 13.
+
 ## 12. RETENTION OF INFORMATION
 
 We hold your information only for as long as necessary for each purpose we use it. We use the following guidelines: \-
@@ -188,27 +190,44 @@ We hold your information only for as long as necessary for each purpose we use i
 - Time limits for making a claim.
 - For as long as we have a reasonable need for managing our relationship with you or running our organisation.
 
-## 13. HIRING CARE STAFF THROUGH LIFTED TALENT
+## 13. HIRING CARE WORKERS THROUGH HIRE.LIFTED-TALENT.COM
 
-This section explains how we use information you give us when you tell us about care staff your organisation needs. It adds to the rest of this policy.
+This section is for care providers who use hire.lifted-talent.com to tell us about the care workers they need. It explains how we use the information you give us and what the site stores on or reads from your device. It adds to the rest of this policy.
 
 **What we collect.** Your name, your work email address, your organisation's name and postcode, the roles you want to fill, and anything else you tell us in the chat. If we don't yet cover your area, you can join our waiting list with the same details.
 
 **Why we use it.** To reply to you, discuss your staffing needs, and tell you when we cover your area if you join the waiting list. We do this because it's in our legitimate interests to respond to organisations that contact us, and you would expect us to.
 
-**Keeping the site secure.** To stop automated abuse, we use Cloudflare Turnstile to check that the form is being used by a person. Cloudflare processes technical information from your device to do this. We also keep a scrambled form of your IP address for up to two hours to limit repeated submissions. We can't use it to find out who you are, and it's deleted automatically.
-
 **Who handles it.**
 
 - Your details are stored with Amazon Web Services in London.
 - A copy is sent to a private channel in Slack, which our team uses to respond quickly.
-- Slack and Cloudflare are based in the United States. Where your information is transferred outside the UK, we rely on the UK Extension to the EU–US Data Privacy Framework or the UK International Data Transfer Addendum, depending on the provider, to protect it.
+- Cloudflare checks that the form is being used by a person (see "Keeping the site secure" below).
+- Mixpanel stores our visit statistics for us in the European Union (see "Visit statistics" below).
+- Slack, Cloudflare and Mixpanel are based in the United States. Where your information is transferred outside the UK, we rely on the UK Extension to the EU–US Data Privacy Framework or the UK International Data Transfer Addendum, depending on the provider, to protect it.
 
-**How long we keep it.** We keep your enquiry for 180 days, then delete it automatically. The copy in our Slack channel is also deleted automatically after 180 days. If we go on to work with your organisation, we keep the information we need for that relationship as described in section 12. Backup copies are deleted within a further 35 days.
+**Keeping the site secure.** When you send your details, we use Cloudflare Turnstile to check that you're a person and not an automated program. Turnstile reads technical information from your browser to do this. It is strictly necessary to protect the site and the people who use it from abuse, so we do not ask for your consent. Cloudflare processes this information for us. It also uses it, as its own controller, to improve its bot detection. See Cloudflare's privacy policy for details.
+
+Our server also keeps a scrambled form of your IP address for up to two hours to limit repeated submissions. It is stored on our servers, not on your device. We can't use it to find out who you are, and it's deleted automatically. We do this because it is in our legitimate interests to keep the site secure.
+
+**Cookies and your device.** The site does not set any cookies. We store nothing on your device unless you choose "Don't count my visit". We then store one note in your browser, for that tab only, so we remember not to count your visit. It is deleted when you close the tab.
+
+**Visit statistics.** To understand how the site is used, it reports a few events to our own server:
+
+- when the chat starts
+- how far through it you get
+- whether we offered you our waiting list
+- whether your details were sent successfully
+
+These events can include a broad UK region, such as "London", and the number of roles you asked about. They never include anything you type, your name, email address, organisation, postcode or IP address. Each visit gets a random reference that lasts only until you close or reload the page, so we cannot link one visit to another. Our server passes these events to Mixpanel, which stores them for us in the European Union.
+
+We do this because it is in our legitimate interests to improve the site. UK law allows this without asking for your consent, as long as we tell you about it and you can easily object.
+
+**How to object to visit statistics.** Choose "Don't count my visit" at the bottom of the chat, or switch on Global Privacy Control in your browser. Either way, your visit sends no statistics. Objecting does not affect anything else on the site.
+
+**How long we keep it.** We keep your enquiry for 180 days, then delete it automatically. The copy in our Slack channel is also deleted automatically after 180 days. If we go on to work with your organisation, we keep the information we need for that relationship as described in section 12. Backup copies are deleted within a further 35 days. Visit statistics are kept for 180 days.
 
 **Your rights.** You can ask to see, correct or delete your details, or object to us using them, at any time by emailing legal@lifted-talent.com. Section 10 sets out all of your rights.
-
-**Site statistics.** We record anonymous events, such as when the chat is started and whether a form is sent, to understand how the page is used. This doesn't use cookies or store anything on your device. We don't send your IP address, your location or anything you type to our analytics provider, Mixpanel. If your browser sends a Global Privacy Control signal, we record nothing.
 
 ## 14. HOW TO CONTACT US
 
