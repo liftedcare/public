@@ -92,7 +92,7 @@ We use the personal information to provide the direct health, or social care ser
 
 - Processing – this will include using the information to fulfil any request made by you or someone on your behalf with regard to an employment position or receive an email newsletter.
 - Contract – if we have a contract with you, we will process your personal information to fulfil that contract.
-- Consent – generally we will only ask for your consent to process your personal information if there is no other legal ground to process. Where we need your consent, we will ensure you are as fully informed as possible and use that consent solely for the reason you have given it to us. You will be able to change your mind at any time by contacting us at the address in paragraph 13\. Any email or text to you will have a link to let you do so.
+- Consent – generally we will only ask for your consent to process your personal information if there is no other legal ground to process. Where we need your consent, we will ensure you are as fully informed as possible and use that consent solely for the reason you have given it to us. You will be able to change your mind at any time by contacting us at the address in paragraph 14\. Any email or text to you will have a link to let you do so.
 - Necessary to defend legal claims or a court action.
 - Vital interests – where it is necessary to protect your vital interests or those of another person.
 - Public interest – this is usually in line with any applicable laws such as protecting against dishonesty, malpractice or other seriously improper behaviour.
@@ -120,7 +120,7 @@ Your information will only be accessible to our staff and only where it is appro
 
 We will only share your personal information:
 
-- If consent is necessary, we will have taken your consent to us doing so and will provide information for the specific reason your consent was given. You will have the opportunity to withhold consent when you complete the form on which we collect the data or you can do so by contacting us at the address in paragraph 13, at any time.
+- If consent is necessary, we will have taken your consent to us doing so and will provide information for the specific reason your consent was given. You will have the opportunity to withhold consent when you complete the form on which we collect the data or you can do so by contacting us at the address in paragraph 14, at any time.
 - To organisations we work with and for in respect of placing candidates with employment positions.
 - Where it is necessary to protect your vital interest (i.e. your life or health)
 - Other organisations you belong to confirm your entitlement to our services.
@@ -161,7 +161,7 @@ You have the following rights:
 - To obtain and reuse your personal data for your own purposes (right to portability).
 - Not to be subject to a decision based on automated processing.
 
-You can contact us about any of these rights at the address in paragraph 13\. To protect your privacy, we may ask you to prove your identity before we agree to respond to any request. There is no charge for a request, and we will respond to the request within one month.
+You can contact us about any of these rights at the address in paragraph 14\. To protect your privacy, we may ask you to prove your identity before we agree to respond to any request. There is no charge for a request, and we will respond to the request within one month.
 
 If you are not satisfied with the way in which we deal with your request, you can contact the Information Commissioners Office on 0303 123 1113 or at their website www.ico.org.uk.
 
@@ -186,9 +186,31 @@ We hold your information only for as long as necessary for each purpose we use i
 - Time limits for making a claim.
 - For as long as we have a reasonable need for managing our relationship with you or running our organisation.
 
-## 13. HOW TO CONTACT US
+## 13. HIRING CARE STAFF THROUGH LIFTED TALENT
+
+This section explains how we use information you give us when you tell us about care staff your organisation needs. It adds to the rest of this policy.
+
+**What we collect.** Your name, your work email address, your organisation's name and postcode, the roles you want to fill, and anything else you tell us in the chat. If we don't yet cover your area, you can join our waiting list with the same details.
+
+**Why we use it.** To reply to you, discuss your staffing needs, and tell you when we cover your area if you join the waiting list. We do this because it's in our legitimate interests to respond to organisations that contact us, and you would expect us to. [Or: to take steps you've asked for before we enter into a contract with you.]
+
+**Keeping the site secure.** To stop automated abuse, we use Cloudflare Turnstile to check that the form is being used by a person. Cloudflare processes technical information from your device to do this. We also keep a scrambled form of your IP address for up to two hours to limit repeated submissions. We can't use it to find out who you are, and it's deleted automatically.
+
+**Who handles it.**
+
+- Your details are stored with Amazon Web Services in London.
+- A copy is sent to a private channel in Slack, which our team uses to respond quickly.
+- Slack and Cloudflare are based in the United States. Where your information is transferred outside the UK, we rely on [the UK International Data Transfer Addendum / the UK Extension to the EU–US Data Privacy Framework / other safeguard] to protect it.
+
+**How long we keep it.** We keep your enquiry for 180 days, then delete it automatically. The copy in our Slack channel is also deleted automatically after 180 days. If we go on to work with your organisation, we keep the information we need for that relationship as described in section 12. Backup copies are deleted within a further 35 days.
+
+**Your rights.** You can ask to see, correct or delete your details, or object to us using them, at any time by emailing legal@lifted-talent.com. Section 10 sets out all of your rights.
+
+**Site statistics.** We record anonymous events, such as when the chat is started and whether a form is sent, to understand how the page is used. This doesn't use cookies or store anything on your device. We don't send your IP address, your location or anything you type to our analytics provider, Mixpanel. If your browser sends a Global Privacy Control signal, we record nothing.
+
+## 14. HOW TO CONTACT US
 
 If you have any questions about this privacy policy or your rights regarding processing your personal information, or wish to make a complaint please contact:
 legal@lifted-talent.com
 
-This policy was last updated on 23rd June 2026
+This policy was last updated on 15th December 2026
