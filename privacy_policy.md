@@ -92,7 +92,7 @@ We use the personal information to provide the direct health, or social care ser
 
 - Processing – this will include using the information to fulfil any request made by you or someone on your behalf with regard to an employment position or receive an email newsletter.
 - Contract – if we have a contract with you, we will process your personal information to fulfil that contract.
-- Consent – generally we will only ask for your consent to process your personal information if there is no other legal ground to process. Where we need your consent, we will ensure you are as fully informed as possible and use that consent solely for the reason you have given it to us. You will be able to change your mind at any time by contacting us at the address in paragraph 13\. Any email or text to you will have a link to let you do so.
+- Consent – generally we will only ask for your consent to process your personal information if there is no other legal ground to process. Where we need your consent, we will ensure you are as fully informed as possible and use that consent solely for the reason you have given it to us. You will be able to change your mind at any time by contacting us at the address in paragraph 14\. Any email or text to you will have a link to let you do so.
 - Necessary to defend legal claims or a court action.
 - Vital interests – where it is necessary to protect your vital interests or those of another person.
 - Public interest – this is usually in line with any applicable laws such as protecting against dishonesty, malpractice or other seriously improper behaviour.
@@ -120,7 +120,7 @@ Your information will only be accessible to our staff and only where it is appro
 
 We will only share your personal information:
 
-- If consent is necessary, we will have taken your consent to us doing so and will provide information for the specific reason your consent was given. You will have the opportunity to withhold consent when you complete the form on which we collect the data or you can do so by contacting us at the address in paragraph 13, at any time.
+- If consent is necessary, we will have taken your consent to us doing so and will provide information for the specific reason your consent was given. You will have the opportunity to withhold consent when you complete the form on which we collect the data or you can do so by contacting us at the address in paragraph 14, at any time.
 - To organisations we work with and for in respect of placing candidates with employment positions.
 - Where it is necessary to protect your vital interest (i.e. your life or health)
 - Other organisations you belong to confirm your entitlement to our services.
@@ -144,7 +144,7 @@ All information you provide to us is stored on our secure servers. Where we have
 
 Unfortunately, the transmission of information via the internet is not completely secure. Although we will do our best to protect your personal data, we cannot guarantee the security of your data transmitted to our site; any transmission is at your own risk. Once we have received your information, we will use strict procedures and security features to try to prevent unauthorised access.
 
-All the personal data is processed in the UK however for IT hosting and maintenance your information may be situated outside the European Economic Area (EEA).
+We mainly process personal data in the UK. Some of our IT hosting and service providers may hold or access your information outside the UK. When this happens, we make sure it is protected by safeguards required by UK data protection law, such as a UK adequacy decision or the UK International Data Transfer Agreement or Addendum.
 
 You might find links to third party websites on our website. These websites should have their own privacy policies, which you should check. We do not accept any responsibility or liability for their policies whatsoever as we have no control over them.
 
@@ -161,22 +161,26 @@ You have the following rights:
 - To obtain and reuse your personal data for your own purposes (right to portability).
 - Not to be subject to a decision based on automated processing.
 
-You can contact us about any of these rights at the address in paragraph 13\. To protect your privacy, we may ask you to prove your identity before we agree to respond to any request. There is no charge for a request, and we will respond to the request within one month.
+You can contact us about any of these rights at the address in paragraph 14\. To protect your privacy, we may ask you to prove your identity before we agree to respond to any request. There is no charge for a request, and we will respond to the request within one month.
 
 If you are not satisfied with the way in which we deal with your request, you can contact the Information Commissioners Office on 0303 123 1113 or at their website www.ico.org.uk.
 
 ## 11. COOKIES
 
-Our website uses cookies to distinguish you from other users of our website. This helps us to provide you with a good experience when you browse our website and allows us to improve our site. By continuing to browse the site, you are agreeing to our use of cookies.
+Some of our websites use cookies and some do not. Where a site uses cookies, it will tell you which ones when you first visit.
 
-A cookie is a small file of letters and numbers that we store on your browser or the hard drive of your computer if you agree. Cookies contain information that is transferred to your computer’s hard drive.
+A cookie is a small file of letters and numbers that a website stores on your browser or device. Cookies help us give you a good experience when you browse a website and help us improve it.
 
-We use the following cookies:
+The cookies our websites may use fall into these types:
 
-- Strictly necessary cookies. These are cookies that are required for the operation of our website. They include, for example, cookies that enable you to log into secure areas of our website, use a shopping cart or make use of e-billing services.
-- Analytical/performance cookies. These allow us to recognise and count the number of visitors and to see how visitors move around our website when they are using it. This helps us to improve the way our website works, for example, by ensuring that users are finding what they are looking for easily.
-- Functionality cookies. These are used to recognise you when you return to our website. This enables us to personalise our content for you, greet you by name and remember your preferences (for example, your choice of language or region).
-- Targeting cookies. These cookies record your visit to our website, the pages you have visited and the links you have followed. We will use this information to make our website and the advertising displayed on it more relevant to your interests. We may also share this information with third parties for this purpose.
+- Strictly necessary cookies. These are needed for a website to work. They include, for example, cookies that let you log into secure areas of a website, use a shopping cart or use e-billing services.
+- Analytical/performance cookies. These let us recognise and count the number of visitors and see how visitors move around a website. This helps us improve the way it works, for example by making sure people find what they are looking for easily.
+- Functionality cookies. These recognise you when you return to a website. This lets us personalise content for you, greet you by name and remember your preferences (for example, your choice of language or region).
+- Targeting cookies. These record your visit to a website, the pages you have visited and the links you have followed. We use this information to make the website and the advertising shown on it more relevant to your interests. We may also share this information with third parties for this purpose.
+
+We only set cookies that are not strictly necessary if you agree to them. You can change your choice at any time, and you can also block or delete cookies in your browser settings. If you block strictly necessary cookies, parts of a website may not work.
+
+For what hire.lifted-talent.com stores on or reads from your device, see section 13.
 
 ## 12. RETENTION OF INFORMATION
 
@@ -186,9 +190,48 @@ We hold your information only for as long as necessary for each purpose we use i
 - Time limits for making a claim.
 - For as long as we have a reasonable need for managing our relationship with you or running our organisation.
 
-## 13. HOW TO CONTACT US
+## 13. HIRING CARE WORKERS THROUGH HIRE.LIFTED-TALENT.COM
+
+This section is for care providers who use hire.lifted-talent.com to tell us about the care workers they need. It explains how we use the information you give us and what the site stores on or reads from your device. It adds to the rest of this policy.
+
+**What we collect.** Your name, your work email address, your organisation's name and postcode, the roles you want to fill, and anything else you tell us in the chat. If we don't yet cover your area, you can join our waiting list with the same details.
+
+**Why we use it.** To reply to you, discuss your staffing needs, and tell you when we cover your area if you join the waiting list. We do this because it's in our legitimate interests to respond to organisations that contact us, and you would expect us to.
+
+**Who handles it.**
+
+- Your details are stored with Amazon Web Services in London.
+- A copy is sent to a private channel in Slack, which our team uses to respond quickly.
+- Cloudflare checks that the form is being used by a person (see "Keeping the site secure" below).
+- Mixpanel stores our visit statistics for us in the European Union (see "Visit statistics" below).
+- Slack, Cloudflare and Mixpanel are based in the United States. Where your information is transferred outside the UK, we rely on the UK Extension to the EU–US Data Privacy Framework or the UK International Data Transfer Addendum, depending on the provider, to protect it.
+
+**Keeping the site secure.** When you send your details, we use Cloudflare Turnstile to check that you're a person and not an automated program. Turnstile reads technical information from your browser to do this. It is strictly necessary to protect the site and the people who use it from abuse, so we do not ask for your consent. Cloudflare processes this information for us. It also uses it, as its own controller, to improve its bot detection. See Cloudflare's privacy policy for details.
+
+Our server also keeps a scrambled form of your IP address for up to two hours to limit repeated submissions. It is stored on our servers, not on your device. We can't use it to find out who you are, and it's deleted automatically. We do this because it is in our legitimate interests to keep the site secure.
+
+**Cookies and your device.** The site does not set any cookies. We store nothing on your device unless you choose "Don't count my visit". We then store one note in your browser, for that tab only, so we remember not to count your visit. It is deleted when you close the tab.
+
+**Visit statistics.** To understand how the site is used, it reports a few events to our own server:
+
+- when the chat starts
+- how far through it you get
+- whether we offered you our waiting list
+- whether your details were sent successfully
+
+These events can include a broad UK region, such as "London", and the number of roles you asked about. They never include anything you type, your name, email address, organisation, postcode or IP address. Each visit gets a random reference that lasts only until you close or reload the page, so we cannot link one visit to another. Our server passes these events to Mixpanel, which stores them for us in the European Union.
+
+We do this because it is in our legitimate interests to improve the site. UK law allows this without asking for your consent, as long as we tell you about it and you can easily object.
+
+**How to object to visit statistics.** Choose "Don't count my visit" at the bottom of the chat, or switch on Global Privacy Control in your browser. Either way, your visit sends no statistics. Objecting does not affect anything else on the site.
+
+**How long we keep it.** We keep your enquiry for 180 days, then delete it automatically. The copy in our Slack channel is also deleted automatically after 180 days. If we go on to work with your organisation, we keep the information we need for that relationship as described in section 12. Backup copies are deleted within a further 35 days. Visit statistics don't identify you, and Mixpanel deletes them automatically after two years.
+
+**Your rights.** You can ask to see, correct or delete your details, or object to us using them, at any time by emailing legal@lifted-talent.com. Section 10 sets out all of your rights.
+
+## 14. HOW TO CONTACT US
 
 If you have any questions about this privacy policy or your rights regarding processing your personal information, or wish to make a complaint please contact:
 legal@lifted-talent.com
 
-This policy was last updated on 23rd June 2026
+This policy was last updated on 15th December 2026
