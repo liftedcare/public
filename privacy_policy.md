@@ -225,7 +225,7 @@ We do this because it is in our legitimate interests to improve the site. UK law
 
 **How to object to visit statistics.** Choose "Don't count my visit" at the bottom of the chat, or switch on Global Privacy Control in your browser. Either way, your visit sends no statistics. Objecting does not affect anything else on the site.
 
-**How long we keep it.** We keep your enquiry for 180 days, then delete it automatically. The copy in our Slack channel is also deleted automatically after 180 days. If we go on to work with your organisation, we keep the information we need for that relationship as described in section 12. Backup copies are deleted within a further 35 days. Visit statistics are kept for 180 days.
+**How long we keep it.** We keep your enquiry for 180 days, then delete it automatically. The copy in our Slack channel is also deleted automatically after 180 days. If we go on to work with your organisation, we keep the information we need for that relationship as described in section 12. Backup copies are deleted within a further 35 days. Visit statistics don't identify you, and Mixpanel deletes them automatically after two years.
 
 **Your rights.** You can ask to see, correct or delete your details, or object to us using them, at any time by emailing legal@lifted-talent.com. Section 10 sets out all of your rights.
 
